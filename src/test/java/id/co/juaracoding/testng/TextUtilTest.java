@@ -24,12 +24,16 @@ public class TextUtilTest {
         Assert.assertTrue(actualResult, "Kata 'racecar' seharusnya terdeteksi sebagai palindrome");
     }
 
+    // TEST GAGAL / NEGATIF: Menguji kata yang bukan palindrome agar mengembalikan
+    // false
     @Test
     public void is_palindrome_returns_false_for_non_palindrome() {
         boolean actualResult = TextUtil.isPalindrome("juaracoding");
         Assert.assertFalse(actualResult, "Kata 'juaracoding' seharusnya BUKAN palindrome");
     }
 
+    // TEST GAGAL / NEGATIF: Menguji input null pada palindrome agar mengembalikan
+    // false
     @Test
     public void is_palindrome_returns_false_for_null_input() {
         boolean actualResult = TextUtil.isPalindrome(null);
@@ -43,6 +47,8 @@ public class TextUtilTest {
         Assert.assertEquals(actualCount, expectedCount, "Jumlah huruf vokal pada 'JuaraCoding' seharusnya 5");
     }
 
+    // TEST GAGAL / NEGATIF: Menguji input null dan string kosong agar menghasilkan
+    // 0 vokal
     @Test
     public void count_vowels_returns_zero_for_null_or_empty_text() {
         Assert.assertEquals(TextUtil.countVowels(null), 0, "Input null seharusnya menghasilkan 0 vokal");

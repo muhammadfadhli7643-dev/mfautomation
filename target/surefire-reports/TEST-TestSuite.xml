@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="0.486" tests="16" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Project\JuaraCoding\pratikum-automation\target\test-classes;C:\Project\JuaraCoding\pratikum-automation\target\classes;C:\Users\fadhli\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\fadhli\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\fadhli\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\fadhli\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\fadhli\AppData\Local\Temp\surefire1805208454986563008\surefirebooter-20261224141401957_3.jar C:\Users\fadhli\AppData\Local\Temp\surefire1805208454986563008 2026-12-24T14-14-01_841-jvmRun1 surefire-20261224141401957_1tmp surefire_0-20261224141401957_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Project\JuaraCoding\pratikum-automation\target\test-classes;C:\Project\JuaraCoding\pratikum-automation\target\classes;C:\Users\fadhli\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\fadhli\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\fadhli\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\fadhli\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\fadhli"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Project\JuaraCoding\pratikum-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\fadhli\AppData\Local\Temp\surefire1805208454986563008\surefirebooter-20261224141401957_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
+    <property name="user.name" value="fadhli"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
+    <property name="localRepository" value="C:\Users\fadhli\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\fadhli\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.4.1"/>
+    <property name="user.dir" value="C:\Project\JuaraCoding\pratikum-automation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\dotnet\;C:\Users\fadhli\App Data\Local\Android\cmdline-tools\tools\bin;C:\Users\fadhli\AppData\Local\Android\cmdline-tools\tools\bin;C:\Users\fadhli\AppData\Local\Android\platform-tools;C:\dokumen\SQA\D1\maven\apache-maven-3.10.0\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Program Files\nodejs\;C:\Users\fadhli\AppData\Local\Microsoft\WindowsApps;C:\Users\fadhli\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\fadhli\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\fadhli\AppData\Local\GitHubDesktop\bin;C:\Users\fadhli\AppData\Local\Programs\Antigravity IDE\bin;C:\dokumen\SQA\Materi\D1\maven\apache-maven-3.10.0\bin;C:\Users\fadhli\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Program Files\PostgreSQL\18\bin;C:\Users\fadhli\AppData\Roaming\npm;c:\Users\fadhli\.antigravity-ide\extensions\vscjava.vscode-java-debug-0.60.1-universal\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="count_vowels_returns_correct_count_for_normal_text" classname="id.co.juaracoding.testng.TextUtilTest" time="0.002">
+    <system-out><![CDATA[=== Memulai Pengujian TextUtilTest ===
+-> Menjalankan skenario test...
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="count_vowels_returns_zero_for_null_or_empty_text" classname="id.co.juaracoding.testng.TextUtilTest" time="0.0">
+    <system-out><![CDATA[-> Menjalankan skenario test...
+]]></system-out>
+  </testcase>
+  <testcase name="is_palindrome_returns_false_for_non_palindrome" classname="id.co.juaracoding.testng.TextUtilTest" time="0.0">
+    <system-out><![CDATA[-> Menjalankan skenario test...
+]]></system-out>
+  </testcase>
+  <testcase name="is_palindrome_returns_false_for_null_input" classname="id.co.juaracoding.testng.TextUtilTest" time="0.0">
+    <system-out><![CDATA[-> Menjalankan skenario test...
+]]></system-out>
+  </testcase>
+  <testcase name="is_palindrome_returns_true_for_racecar" classname="id.co.juaracoding.testng.TextUtilTest" time="0.0">
+    <system-out><![CDATA[-> Menjalankan skenario test...
+]]></system-out>
+  </testcase>
+  <testcase name="testSetAndGetNama" classname="id.co.juaracoding.testng.KaryawanTest" time="0.0"/>
+  <testcase name="testSetAndGetJabatan" classname="id.co.juaracoding.testng.KaryawanTest" time="0.0"/>
+  <testcase name="testsetsalary" classname="id.co.juaracoding.testng.KaryawanTest" time="0.0"/>
+  <testcase name="testcalculateSalary" classname="id.co.juaracoding.testng.KaryawanTest" time="0.0"/>
+  <testcase name="testSetNegativeSalary" classname="id.co.juaracoding.testng.KaryawanTest" time="0.002"/>
+  <testcase name="testcalculateTax" classname="id.co.juaracoding.testng.KaryawanTest" time="0.0"/>
+  <testcase name="testAdd" classname="id.co.juaracoding.testng.CalculatorTest" time="0.0"/>
+  <testcase name="testSubtract" classname="id.co.juaracoding.testng.CalculatorTest" time="0.0"/>
+  <testcase name="testMultiply" classname="id.co.juaracoding.testng.CalculatorTest" time="0.0"/>
+  <testcase name="testDivide" classname="id.co.juaracoding.testng.CalculatorTest" time="0.0"/>
+  <testcase name="testDivideByZero" classname="id.co.juaracoding.testng.CalculatorTest" time="0.001"/>
+</testsuite>
